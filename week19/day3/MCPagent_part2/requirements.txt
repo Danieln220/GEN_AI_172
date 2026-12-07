@@ -1,0 +1,6 @@
+# Python dependencies for the smolagents-powered Dev Assistant
+# mcp is pinned below 2.0: version 2 renamed FastMCP and changed the client API
+mcp>=1.12,<2
+smolagents[litellm,mcp]>=1.20
+streamlit
+python-dotenv
